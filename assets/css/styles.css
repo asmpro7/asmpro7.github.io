@@ -1126,7 +1126,15 @@ a:hover {
   .contact-box .btn {
     width: 100%;
     min-height: 44px;
-    word-break: break-word;
+    padding: 0.6rem 0.75rem;
+    font-size: clamp(0.75rem, 3.6vw, 0.92rem);
+    white-space: nowrap;
+  }
+
+  .hero-cta .btn,
+  .filter-pill,
+  .chip {
+    max-width: 100%;
   }
 
   .collapsible {
