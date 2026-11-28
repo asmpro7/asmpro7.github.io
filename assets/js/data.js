@@ -1068,22 +1068,11 @@ window.PORTFOLIO_DATA = {
       description: "Awarded Best Poster Prize for undergraduate clinical research."
     },
     {
-      title: "Poster Presentation: Yerevan Pain Days 2025 & 1st AICPM",
-      venue: "Armenian International Healthcare Expo (1st Armenian International Congress on Pain Medicine)",
-      period: "Nov 2025",
-      description: "International scientific poster presentation."
-    },
-    {
       title: "Speaker: 4th Egyptian Parkinson and Movement Disorders Conference",
       venue: "Speaker Certificate",
       period: "Conference Talk",
+      featured: true,
       description: "Delivered oral presentation on movement disorders evidence synthesis."
-    },
-    {
-      title: "DeVoice: National Social Venture Competition & Enpact EIIE 2024",
-      venue: "National Recognition (Egypt)",
-      period: "2024",
-      description: "Recognized among the best social venture projects in Egypt."
     }
   ],
 
