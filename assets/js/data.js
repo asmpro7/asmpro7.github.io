@@ -34,9 +34,9 @@ window.PORTFOLIO_DATA = {
 
   metrics: [
     {
-      value: "19",
+      value: "20",
       label: "Publications",
-      sub: "12 full papers & preprints · 7 abstracts"
+      sub: "12 full papers & preprints · 8 abstracts"
     },
     {
       value: "8,600+",
@@ -499,6 +499,36 @@ window.PORTFOLIO_DATA = {
       featured: false,
       citations: 0,
       methodTag: "AHA Circulation Abstract"
+    },
+    {
+      id: "clml-menin-aml-2026",
+      title: "AML-1131: Efficacy and Safety of Menin Inhibitors in NPM1-Mutated and KMT2A-Rearranged Acute Leukemia: A Systematic Review and Meta-Analysis",
+      authors: [
+        "Hothifa M. Al-Tamimi",
+        "Khaled Albakri",
+        "Abdallah Adel Nofal",
+        "Ahmed Abdelmageed",
+        "Youssef Nader",
+        "Amr Gamal ElAdl",
+        "Ayham R. A. Zidat",
+        "Ahmed L. Youseif",
+        "Mohamed N. Salem",
+        "Sulaf AlMaaitah",
+        "Yazan F. Madanat"
+      ],
+      journal: "Clinical Lymphoma, Myeloma and Leukemia",
+      year: 2026,
+      volume: "26",
+      issue: null,
+      pages: "S527",
+      doi: "10.1016/s2152-2650(26)01899-9",
+      fullTextUrl: "https://doi.org/10.1016/s2152-2650(26)01899-9",
+      kind: "abstract",
+      category: "epidemiology",
+      openAccess: false,
+      featured: false,
+      citations: 0,
+      methodTag: "Hematology / Oncology Abstract"
     },
     {
       id: "asco-cardiac-tumors-2026",
