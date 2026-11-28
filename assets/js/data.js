@@ -15,7 +15,7 @@ window.PORTFOLIO_DATA = {
     affiliation: "Faculty of Medicine, Mansoura University",
     email: "AhmedElSaeedMassad@gmail.com",
     website: "https://asmpro7.github.io/",
-    avatar: "https://avatars.githubusercontent.com/u/114514662?v=4",
+    avatar: "assets/images/avatar.jpg",
     shortBio:
       "MBBS candidate at Mansoura University (2022–2027), IHME Global Burden of Disease Collaborator, and Clinical Researcher at Negida Corporation. I conduct evidence synthesis in neurology and medical education, and build open-source R packages (metagroup, MetaDose), a Zotero plugin (Provenance), a figure composer (Figora), and scholarly web tools (Byline).",
     extendedBio:
