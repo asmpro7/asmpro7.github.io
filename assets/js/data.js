@@ -987,7 +987,7 @@ window.PORTFOLIO_DATA = {
       track: "research",
       featured: true,
       description:
-        "Coordinated neurology research teams, methodology workflows, and systematic review / meta-analysis pipelines across neurodegenerative and neuroepidemiological studies."
+        "Coordinated neurology research teams, methodology workflows, and systematic review / meta-analysis pipelines across neurological studies."
     },
     {
       role: "Clinical Researcher",
