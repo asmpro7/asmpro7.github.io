@@ -985,6 +985,7 @@ window.PORTFOLIO_DATA = {
       location: "Arlington, Massachusetts, United States · Remote",
       period: "Aug 2025 – May 2026",
       track: "research",
+      featured: true,
       description:
         "Coordinated neurology research teams, methodology workflows, and systematic review / meta-analysis pipelines across neurodegenerative and neuroepidemiological studies."
     },
@@ -995,7 +996,7 @@ window.PORTFOLIO_DATA = {
       period: "Sep 2024 – Present",
       track: "research",
       description:
-        "Conducted systematic reviews, randomized controlled trial meta-analyses, dose-response meta-regressions, and observational studies resulting in 11 peer-reviewed journal articles and international conference abstracts."
+        "Conducted systematic reviews, randomized controlled trial meta-analyses, dose-response meta-regressions, and observational studies resulting in 11 peer-reviewed journal articles and 8 international conference abstracts."
     },
     {
       role: "Founder & CEO",
@@ -1046,6 +1047,14 @@ window.PORTFOLIO_DATA = {
   ],
 
   awards: [
+    {
+      title: "Invited Panelist: 7th Annual Mansoura Manchester Research Day 2026",
+      venue: "Mansoura Manchester Research Society",
+      period: "Nov 2026",
+      featured: true,
+      description:
+        'Invited panelist in the "Starting Out in Research: Pathways & Student Engagement" discussion held on 5 November 2026 and organized by the Mansoura Manchester Research Society.'
+    },
     {
       title: "Speaker: 3rd Foundation Year Conference 2026",
       venue: "Faculty of Medicine, Mansoura University",

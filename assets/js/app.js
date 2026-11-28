@@ -355,10 +355,7 @@
 
     const expEl = document.getElementById("home-experience");
     if (expEl) {
-      const homeExp = DATA.experience.filter(
-        (e) => !e.role.toLowerCase().includes("coordinator")
-      );
-      expEl.innerHTML = homeExp.slice(0, 4).map(renderTimelineCard).join("");
+      expEl.innerHTML = DATA.experience.slice(0, 4).map(renderTimelineCard).join("");
     }
 
     const awardsEl = document.getElementById("home-awards");
