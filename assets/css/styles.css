@@ -91,6 +91,8 @@ body {
   font-family: var(--font-sans);
   font-size: 16px;
   line-height: 1.6;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -585,6 +587,14 @@ a:hover {
   gap: 1rem;
 }
 
+.metric-card,
+.paper-card,
+.repo-card,
+.timeline-card,
+.contact-box {
+  min-width: 0;
+}
+
 .paper-card {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
@@ -644,6 +654,8 @@ a:hover {
   font-size: 0.76rem;
   color: var(--ink-muted);
   margin-left: auto;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 /* Repo Cards */
@@ -720,7 +732,14 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
+  max-width: 100%;
   overflow-x: auto;
+}
+
+.repo-install code {
+  min-width: 0;
+  overflow-x: auto;
+  white-space: nowrap;
 }
 
 .repo-actions {
@@ -883,8 +902,13 @@ a:hover {
 
 /* Responsive */
 @media (max-width: 900px) {
+  .hero {
+    padding: 2.5rem 0 2rem;
+  }
+
   .hero-grid {
     grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
 
   .avatar-card {
@@ -893,8 +917,8 @@ a:hover {
   }
 
   .avatar-img {
-    width: 120px;
-    height: 120px;
+    width: 124px;
+    height: 124px;
   }
 
   .metrics-grid {
@@ -909,6 +933,10 @@ a:hover {
 }
 
 @media (max-width: 720px) {
+  .container {
+    padding: 0 1rem;
+  }
+
   .menu-toggle {
     display: inline-flex;
   }
@@ -919,20 +947,202 @@ a:hover {
     top: 64px;
     left: 0;
     right: 0;
+    z-index: 45;
     flex-direction: column;
     align-items: stretch;
+    gap: 0.2rem;
     background: var(--bg-elevated);
     border-bottom: 1px solid var(--border);
-    padding: 0.75rem 1.25rem;
+    box-shadow: var(--shadow-md);
+    padding: 0.75rem 1rem 1rem;
+  }
+
+  .nav-links a {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 0.6rem 0.85rem;
   }
 
   .nav-links.open {
     display: flex;
   }
 
+  .section {
+    padding: 2.1rem 0;
+  }
+
+  .page-banner {
+    padding: 1.9rem 0 1.5rem;
+  }
+
+  .controls-bar {
+    gap: 0.75rem;
+  }
+
+  .search-input {
+    width: 100%;
+    min-width: 0;
+    flex: 1 1 100%;
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  .filter-pill {
+    min-height: 36px;
+    padding: 0.42rem 0.8rem;
+  }
+
   .paper-id-note {
     margin-left: 0;
     width: 100%;
+  }
+
+  .contact-box {
+    padding: 1.35rem 1.15rem;
+    gap: 1.1rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .brand {
+    gap: 0.5rem;
+    font-size: 0.94rem;
+    white-space: nowrap;
+  }
+
+  .brand-logo {
+    width: 30px;
+    height: 30px;
+  }
+
+  .icon-btn {
+    height: 34px;
+    padding: 0 0.6rem;
+    font-size: 0.82rem;
+  }
+
+  .hero {
+    padding: 1.75rem 0 1.65rem;
+  }
+
+  .hero-grid {
+    gap: 1.15rem;
+  }
+
+  .avatar-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.9rem;
+  }
+
+  .avatar-img {
+    width: 84px;
+    height: 84px;
+    border-radius: 16px;
+  }
+
+  .avatar-caption {
+    text-align: left;
+  }
+
+  .eyebrow {
+    font-size: 0.73rem;
+    line-height: 1.4;
+    border-radius: 10px;
+    padding: 0.35rem 0.65rem;
+    margin-bottom: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .hero-lead {
+    font-size: 0.98rem;
+    line-height: 1.58;
+  }
+
+  .hero-cta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  .hero-cta .btn {
+    min-height: 44px;
+    padding: 0.6rem 0.8rem;
+    font-size: 0.88rem;
+  }
+
+  .hero-cta .btn-primary {
+    grid-column: 1 / -1;
+  }
+
+  .id-pill {
+    font-size: 0.78rem;
+    padding: 0.38rem 0.65rem;
+  }
+
+  .metrics-section {
+    padding: 1.35rem 0;
+  }
+
+  .metrics-grid {
+    gap: 0.65rem;
+  }
+
+  .metric-card {
+    padding: 0.95rem 0.95rem;
+  }
+
+  .metric-value {
+    font-size: 1.65rem;
+  }
+
+  .section-head .btn {
+    width: 100%;
+    min-height: 42px;
+  }
+
+  .paper-card,
+  .repo-card,
+  .timeline-card {
+    padding: 1.05rem 1rem;
+  }
+
+  .btn-sm {
+    min-height: 36px;
+    padding: 0.42rem 0.72rem;
+  }
+
+  .contact-box .paper-actions {
+    width: 100%;
+  }
+
+  .contact-box .btn {
+    width: 100%;
+    min-height: 44px;
+    word-break: break-word;
+  }
+
+  .collapsible {
+    padding: 0.85rem 0.95rem;
+  }
+
+  .collapsible summary {
+    gap: 0.6rem;
+    font-size: 0.94rem;
+  }
+
+  .toast {
+    left: 1rem;
+    right: 1rem;
+    bottom: 1rem;
+    text-align: center;
   }
 }
 
