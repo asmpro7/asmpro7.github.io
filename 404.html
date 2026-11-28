@@ -4,22 +4,149 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Page Not Found | Ahmed Abdelmageed</title>
+  <meta name="description" content="The requested page could not be found on Ahmed Abdelmageed's portfolio." />
   <meta name="robots" content="noindex, follow" />
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
-  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("portfolio-theme");
+        if (!t && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (_) {}
+    })();
+  </script>
 </head>
-<body>
-  <main class="container" style="padding: 5rem 1.25rem; text-align: center;">
-    <div class="eyebrow">404</div>
-    <h1 style="font-family: var(--font-serif); font-size: 2.2rem; margin: 0 0 0.75rem;">Page Not Found</h1>
-    <p style="color: var(--ink-secondary); margin: 0 auto 1.5rem; max-width: 46ch;">
-      The page you requested does not exist on <code>asmpro7.github.io</code>.
-    </p>
-    <div class="paper-actions" style="justify-content: center;">
-      <a class="btn btn-primary" href="index.html">Return Home</a>
-      <a class="btn btn-secondary" href="papers.html">Browse Papers</a>
-      <a class="btn btn-secondary" href="software.html">Browse Software</a>
+<body class="page-404" data-page="404">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="/">
+        <img class="brand-logo" src="/assets/images/favicon.svg" alt="" width="34" height="34" />
+        <span>Ahmed Abdelmageed</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/papers.html">Papers</a>
+        <a href="/software.html">Software &amp; Repos</a>
+        <a href="/experience.html">Experience &amp; CV</a>
+        <a href="/#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle">Dark</button>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="error-wrap">
+        <section class="error-card" aria-labelledby="error-heading">
+          <div class="error-card-inner">
+            <div class="error-status-row">
+              <span class="error-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+                </svg>
+                HTTP 404 · RECORD NOT INDEXED
+              </span>
+              <span class="error-path" aria-label="Requested path">
+                Path: <code id="missing-path">/unknown</code>
+              </span>
+            </div>
+
+            <div class="error-hero">
+              <div class="error-code" aria-hidden="true">404</div>
+              <div>
+                <h1 class="error-title" id="error-heading">This entry isn't in the notebook.</h1>
+                <p class="error-lead">
+                  The URL you followed does not exist or may have moved during the portfolio update. Return to the main overview or jump straight to a verified section below.
+                </p>
+              </div>
+            </div>
+
+            <div class="error-actions">
+              <a class="btn btn-primary" href="/">Return Home</a>
+              <button type="button" class="btn btn-secondary" id="go-back-btn" hidden>Previous Page</button>
+              <a class="btn btn-secondary" href="mailto:AhmedElSaeedMassad@gmail.com">Report Broken Link</a>
+            </div>
+          </div>
+        </section>
+
+        <nav class="error-routes" aria-label="Suggested sections">
+          <a class="route-card" href="/papers.html">
+            <div class="route-card-top">
+              <span class="route-card-kicker">Publications</span>
+              <span class="route-card-arrow" aria-hidden="true">→</span>
+            </div>
+            <div>
+              <h2>Papers &amp; Abstracts</h2>
+              <p>20 peer-reviewed articles, preprints, and conference abstracts with direct DOIs and BibTeX.</p>
+            </div>
+          </a>
+
+          <a class="route-card" href="/software.html">
+            <div class="route-card-top">
+              <span class="route-card-kicker">Open Source</span>
+              <span class="route-card-arrow" aria-hidden="true">→</span>
+            </div>
+            <div>
+              <h2>Software &amp; CRAN</h2>
+              <p>R packages (metagroup, MetaDose), Provenance Zotero plugin, Figora, Byline, and tools.</p>
+            </div>
+          </a>
+
+          <a class="route-card" href="/experience.html">
+            <div class="route-card-top">
+              <span class="route-card-kicker">Academic Track</span>
+              <span class="route-card-arrow" aria-hidden="true">→</span>
+            </div>
+            <div>
+              <h2>Experience &amp; CV</h2>
+              <p>Mansoura University MBBS, IHME GBD Collaborator, Negida Corporation, honors, and awards.</p>
+            </div>
+          </a>
+        </nav>
+      </div>
     </div>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Ahmed Abdelmageed · Mansoura, Egypt · Hosted on GitHub Pages</div>
+      <div class="paper-actions">
+        <a href="https://www.researchgate.net/profile/Ahmed-Abdelmageed-5/" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://orcid.org/0009-0002-7902-690X" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://scholar.google.com/citations?user=tn4N5H8AAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a>
+        <a href="https://github.com/asmpro7" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/asmpro/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:AhmedElSaeedMassad@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/app.js"></script>
+  <script>
+    (function () {
+      var pathEl = document.getElementById("missing-path");
+      if (pathEl && window.location && window.location.pathname) {
+        pathEl.textContent = window.location.pathname + (window.location.search || "");
+      }
+      var backBtn = document.getElementById("go-back-btn");
+      if (backBtn && window.history && window.history.length > 1) {
+        backBtn.hidden = false;
+        backBtn.addEventListener("click", function () {
+          window.history.back();
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
